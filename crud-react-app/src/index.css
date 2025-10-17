@@ -1,0 +1,152 @@
+/* ====== Global Styles ====== */
+:root {
+  --primary-color: #2563eb;
+  --primary-hover: #1d4ed8;
+  --bg-light: #f9fafb;
+  --text-dark: #111827;
+  --border-color: #e5e7eb;
+  --radius: 10px;
+  --shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  --transition: all 0.25s ease-in-out;
+}
+
+body {
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  margin: 0;
+  padding: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+}
+
+/* ====== Container ====== */
+.container {
+  width: 100%;
+  max-width: 600px;
+  background: white;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 30px;
+  transition: var(--transition);
+}
+
+.container h1 {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  color: var(--primary-color);
+  text-align: center;
+  letter-spacing: 0.5px;
+}
+
+/* ====== Form Styling ====== */
+.user-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.user-form input,
+.user-form select,
+.user-form textarea {
+  padding: 12px 14px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  font-size: 0.95rem;
+  outline: none;
+  transition: var(--transition);
+  background-color: #fff;
+}
+
+.user-form input:focus,
+.user-form select:focus,
+.user-form textarea:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.user-form button {
+  background: var(--primary-color);
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: var(--radius);
+  cursor: pointer;
+  font-weight: 500;
+  transition: var(--transition);
+  font-size: 1rem;
+}
+
+.user-form button:hover {
+  background: var(--primary-hover);
+  transform: translateY(-1px);
+}
+
+/* ====== User List ====== */
+.user-list {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.user-card {
+  background: #fff;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 16px 20px;
+  transition: var(--transition);
+}
+
+.user-card:hover {
+  transform: translateY(-3px);
+}
+
+.user-card p {
+  margin: 5px 0;
+  font-size: 0.95rem;
+  color: #374151;
+}
+
+.user-card strong {
+  color: #111827;
+}
+
+.buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+button.edit-btn,
+button.delete-btn {
+  flex: 1;
+  padding: 10px;
+  border-radius: var(--radius);
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 0.9rem;
+  transition: var(--transition);
+}
+
+button.edit-btn {
+  background-color: #10b981;
+  color: white;
+}
+
+button.delete-btn {
+  background-color: #ef4444;
+  color: white;
+}
+
+button.edit-btn:hover {
+  background-color: #059669;
+}
+
+button.delete-btn:hover {
+  background-color: #dc2626;
+}
